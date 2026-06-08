@@ -1,0 +1,18 @@
+# Build folders
+bin/
+obj/
+
+# Playwright downloads
+.playwright/
+
+# Reports
+report/
+Reports/
+Screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
